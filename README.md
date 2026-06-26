@@ -29,4 +29,3 @@ A simple full-stack MERN application that allows users to create and share posts
 
 
 
-⭐ If you enjoyed this project or found it helpful, consider giving it a star!
